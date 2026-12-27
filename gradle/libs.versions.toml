@@ -124,7 +124,7 @@ hilt-gradlePlugin = { group = "com.google.dagger", name = "hilt-android-gradle-p
 accompanist-pager = { module = "com.google.accompanist:accompanist-pager", version.ref = "accompanistPager" }
 accompanist-pager-indicator = { module = "com.google.accompanist:accompanist-pager-indicators", version.ref = "accompanistPager" }
 
-startup = "androidx.startup:startup-runtime:1.1.1"
+startup = "androidx.startup:startup-runtime:1.2.0"
 
 # Flipper
 soloader = "com.facebook.soloader:soloader:0.10.5"
